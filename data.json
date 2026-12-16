@@ -934,6 +934,40 @@
    "dest": "YEG",
    "depart": "2027-01-15",
    "ret": "2027-02-05"
+  },
+  {
+   "price": 1021.0,
+   "base_price": 901.0,
+   "bag_fee": 120.0,
+   "stops": 1,
+   "airlines": "American",
+   "via": "DFW",
+   "duration_min": 1600,
+   "level": "typical",
+   "tlow": 800,
+   "thigh": 1750,
+   "link": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhogEgoyMDI3LTAxLTE1KAFqBwgBEgNTQ0xyBwgBEgNZWUMaIBIKMjAyNy0wMi0wNSgBagcIARIDWVlDcgcIARIDU0NMQAFIAXABmAEB&tfu=EgIIAQ",
+   "ts": "2026-12-16T05:45:23+00:00",
+   "dest": "YYC",
+   "depart": "2027-01-15",
+   "ret": "2027-02-05"
+  },
+  {
+   "price": 1913.0,
+   "base_price": 1793.0,
+   "bag_fee": 120.0,
+   "stops": 1,
+   "airlines": "Air Canada",
+   "via": "YUL",
+   "duration_min": 1044,
+   "level": "typical",
+   "tlow": 840,
+   "thigh": 2100,
+   "link": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhogEgoyMDI3LTAxLTE1KAFqBwgBEgNTQ0xyBwgBEgNZRUcaIBIKMjAyNy0wMi0wNSgBagcIARIDWUVHcgcIARIDU0NMQAFIAXABmAEB&tfu=EgIIAQ",
+   "ts": "2026-12-16T05:45:28+00:00",
+   "dest": "YEG",
+   "depart": "2027-01-15",
+   "ret": "2027-02-05"
   }
  ],
  "alerts": [
@@ -978,7 +1012,7 @@
    "price": 1802.0
   }
  ],
- "updated": "2026-12-15T09:52:19+00:00",
+ "updated": "2026-12-16T05:45:30+00:00",
  "origin": "SCL",
  "currency": "USD",
  "checked_bags": 1,
