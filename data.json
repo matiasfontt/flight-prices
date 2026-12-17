@@ -1002,6 +1002,23 @@
    "dest": "YEG",
    "depart": "2027-01-15",
    "ret": "2027-02-05"
+  },
+  {
+   "price": 1915.0,
+   "base_price": 1795.0,
+   "bag_fee": 120.0,
+   "stops": 1,
+   "airlines": "Air Canada",
+   "via": "YUL",
+   "duration_min": 1044,
+   "level": "typical",
+   "tlow": 860,
+   "thigh": 2100,
+   "link": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhogEgoyMDI3LTAxLTE1KAFqBwgBEgNTQ0xyBwgBEgNZRUcaIBIKMjAyNy0wMi0wNSgBagcIARIDWUVHcgcIARIDU0NMQAFIAXABmAEB&tfu=EgIIAQ",
+   "ts": "2026-12-17T17:49:28+00:00",
+   "dest": "YEG",
+   "depart": "2027-01-15",
+   "ret": "2027-02-05"
   }
  ],
  "alerts": [
@@ -1046,7 +1063,7 @@
    "price": 1802.0
   }
  ],
- "updated": "2026-12-16T20:55:44+00:00",
+ "updated": "2026-12-17T17:49:30+00:00",
  "origin": "SCL",
  "currency": "USD",
  "checked_bags": 1,
