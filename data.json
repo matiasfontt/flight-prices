@@ -1155,6 +1155,40 @@
    "dest": "YEG",
    "depart": "2027-01-15",
    "ret": "2027-02-05"
+  },
+  {
+   "price": 1426.0,
+   "base_price": 1306.0,
+   "bag_fee": 120.0,
+   "stops": 1,
+   "airlines": "Delta, WestJet",
+   "via": "ATL",
+   "duration_min": 1035,
+   "level": "typical",
+   "tlow": 820,
+   "thigh": 1750,
+   "link": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhogEgoyMDI3LTAxLTE1KAFqBwgBEgNTQ0xyBwgBEgNZWUMaIBIKMjAyNy0wMi0wNSgBagcIARIDWVlDcgcIARIDU0NMQAFIAXABmAEB&tfu=EgIIAQ",
+   "ts": "2026-12-22T18:59:09+00:00",
+   "dest": "YYC",
+   "depart": "2027-01-15",
+   "ret": "2027-02-05"
+  },
+  {
+   "price": 2086.0,
+   "base_price": 1966.0,
+   "bag_fee": 120.0,
+   "stops": 1,
+   "airlines": "Air Canada",
+   "via": "YUL",
+   "duration_min": 1834,
+   "level": "typical",
+   "tlow": 860,
+   "thigh": 2100,
+   "link": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhogEgoyMDI3LTAxLTE1KAFqBwgBEgNTQ0xyBwgBEgNZRUcaIBIKMjAyNy0wMi0wNSgBagcIARIDWUVHcgcIARIDU0NMQAFIAXABmAEB&tfu=EgIIAQ",
+   "ts": "2026-12-22T18:59:13+00:00",
+   "dest": "YEG",
+   "depart": "2027-01-15",
+   "ret": "2027-02-05"
   }
  ],
  "alerts": [
@@ -1199,7 +1233,7 @@
    "price": 1802.0
   }
  ],
- "updated": "2026-12-21T20:57:01+00:00",
+ "updated": "2026-12-22T18:59:15+00:00",
  "origin": "SCL",
  "currency": "USD",
  "checked_bags": 1,
